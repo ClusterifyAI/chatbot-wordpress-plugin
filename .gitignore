@@ -1,0 +1,43 @@
+# Operating System functionality
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Composer
+vendor/
+
+# WordPress related
+/wp-admin/
+/wp-includes/
+/wp-content/languages/
+/wp-content/plugins/
+/wp-content/themes/
+/wp-content/upgrade/
+/wp-content/uploads/
+wp-config.php
+!wp-content/plugins/clusterify-chatbot-wordpress-plugin/
+
+# Numerous always-ignore extensions
+*.diff
+*.err
+*.orig
+*.log
+*.rej
+*.swo
+*.swp
+*.bak
+
+# Folders to ignore
+.hg
+.svn
+.CVS
+intermediate
+.idea
+cache
